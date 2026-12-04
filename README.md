@@ -1,14 +1,32 @@
 # Reto OT Consulting · Repositorio individual de Alexis Arrazola Jiménez (A01664015)
 
+Soporte analítico para la toma de decisiones · Grupo 301 · Socio formador: OT Consulting · Datos con corte al 17 de noviembre de 2026.
+
+## Entrega final
+
+| Entrega | Qué es | Dónde está |
+|---|---|---|
+| **Evidencia 2 · Reporte ejecutivo final** | Documento eje del reto: CRISP-DM, Kimball, análisis, propuestas y conclusión individual, con ligas a cada archivo de este repositorio | [`Evidencia2_Reporte_Ejecutivo_OTC.pdf`](Evidencia2_Reporte_Ejecutivo_OTC.pdf) |
+| **Tablero publicado (Power BI)** | Historia en 6 páginas: Resumen, Capacidad, Costo, Talento y rotación, Personas y activos, Conclusiones | [Abrir el tablero](https://app.powerbi.com/view?r=eyJrIjoiN2ZlNjgxMjQtMzY0MS00YjA4LWJlOTUtNTM1OGU3MmU3ZjVmIiwidCI6ImM2NWEzZWE2LTBmN2MtNDAwYi04OTM0LTVhNmRjMTcwNTY0NSIsImMiOjR9) |
+| **ERP propuesto (demo web del equipo)** | Siguiente versión de la solución: staffing, pronóstico de banca, indicadores e integración con CRM | [otc-indicadores.vercel.app](https://otc-indicadores.vercel.app/) |
+| **Presentación de las Etapas 1 a 4 (Evidencia 1)** | Reto, requerimientos, métricas e indicadores, exploración, tratamiento, reglas de negocio, modelo dimensional y acciones futuras | [`Presentacion_Reto_OTC_Etapas_1a4.ipynb`](Presentacion_Reto_OTC_Etapas_1a4.ipynb) |
+
+## Etapas del reto
+
 | Etapa | Contenido | Dónde está |
 |---|---|---|
-| **Presentación de las Etapas 1 a 4** | Reto, requerimientos, métricas e indicadores, exploración, tratamiento, reglas de negocio, modelo dimensional y acciones futuras | [`Presentacion_Reto_OTC_Etapas_1a4.ipynb`](Presentacion_Reto_OTC_Etapas_1a4.ipynb) |
-| 2. Análisis y exploración de datos | Este README y el cuaderno de exploración | [`README.md`](#avance-reto-etapa-2--análisis-y-exploración-de-los-datos-ot-consulting), [`OTC_EDA.ipynb`](OTC_EDA.ipynb), [`Agregar_columnas/`](Agregar_columnas) |
-| 3. Tratamiento y acondicionamiento | ETL en Python: métodos M01–M11, bitácora, validaciones y 8 tablas limpias | [`OTC_Etapa3_Acondicionamiento.ipynb`](OTC_Etapa3_Acondicionamiento.ipynb) · [`Etapa3_Acondicionamiento.md`](Etapa3_Acondicionamiento.md) |
-| 4. Modelo dimensional lógico | Modelo en estrella `HECHOS_ASIGNACION` con 6 dimensiones | [`Etapa4_Modelo_Dimensional.md`](Etapa4_Modelo_Dimensional.md) · [`modelo_estrella.png`](modelo_estrella.png) |
-| 5. Consultas por dimensión y solución | Consultas SQL de las 9 dimensiones (MySQL), cuaderno de Python que las ejecuta, tablero de Power BI y documento para el socio formador | [`Etapa5_Dimensiones_datos_y_solucion.md`](Etapa5_Dimensiones_datos_y_solucion.md) · [`Etapa5_Consultas_por_dimension.ipynb`](Etapa5_Consultas_por_dimension.ipynb) · `00_cargar_datos.sql` a `90_dim_departamento.sql` · [`Tablero_etapa_5.pbix`](Tablero_etapa_5.pbix) |
+| 1. Justificación y planeación | Contexto de OTC, objetivo, justificación y guía de entrevista (documento de equipo) | [`Documentos_etapas/Etapa1_Justificacion_y_Planeacion.pdf`](Documentos_etapas/Etapa1_Justificacion_y_Planeacion.pdf) |
+| 2. Análisis y exploración de datos | Documento individual (más abajo en este README), cuaderno de exploración y columnas calculadas | [`README.md`](#avance-reto-etapa-2--análisis-y-exploración-de-los-datos-ot-consulting) · [`OTC_EDA.ipynb`](OTC_EDA.ipynb) · [`Agregar_columnas/`](Agregar_columnas) |
+| 3. Tratamiento y acondicionamiento | ETL en Python: métodos M01–M11, bitácora, validaciones y 8 tablas limpias | [`OTC_Etapa3_Acondicionamiento.ipynb`](OTC_Etapa3_Acondicionamiento.ipynb) · [`Etapa3_Acondicionamiento.md`](Etapa3_Acondicionamiento.md) · [`Documentos_etapas/Etapa3_Tratamiento_y_Acondicionamiento.pdf`](Documentos_etapas/Etapa3_Tratamiento_y_Acondicionamiento.pdf) |
+| 4. Modelo dimensional lógico | Modelo en estrella `HECHOS_ASIGNACION` con 6 dimensiones | [`Etapa4_Modelo_Dimensional.md`](Etapa4_Modelo_Dimensional.md) · [`modelo_estrella.png`](modelo_estrella.png) · [`Documentos_etapas/Etapa4_Modelo_Dimensional_Logico.pdf`](Documentos_etapas/Etapa4_Modelo_Dimensional_Logico.pdf) |
+| 5. Modelo físico y consultas por dimensión | Almacén `otc_dw` en MySQL, consultas de las 9 dimensiones, cuaderno de Python, tablero y documento para el socio formador | [`Etapa5_Dimensiones_datos_y_solucion.md`](Etapa5_Dimensiones_datos_y_solucion.md) · [`Etapa5_Consultas_por_dimension.ipynb`](Etapa5_Consultas_por_dimension.ipynb) · `00_cargar_datos.sql` a `90_dim_departamento.sql` · [`Tablero_etapa_5.pbix`](Tablero_etapa_5.pbix) · [`Documentos_etapas/Etapa5_Modelo_Fisico_y_Mecanismos_de_Analisis.pdf`](Documentos_etapas/Etapa5_Modelo_Fisico_y_Mecanismos_de_Analisis.pdf) · [`Documentos_etapas/Etapa5_Entregable_Socio_Formador.pdf`](Documentos_etapas/Etapa5_Entregable_Socio_Formador.pdf) |
+| 6. Tablero e historia | Tablero de Power BI de 6 páginas publicado en la web | [Abrir el tablero](https://app.powerbi.com/view?r=eyJrIjoiN2ZlNjgxMjQtMzY0MS00YjA4LWJlOTUtNTM1OGU3MmU3ZjVmIiwidCI6ImM2NWEzZWE2LTBmN2MtNDAwYi04OTM0LTVhNmRjMTcwNTY0NSIsImMiOjR9) |
 
-Los Excel originales de OTC no se suben. Desde la Etapa 5, `00_cargar_datos.sql` y `Tablero_etapa_5.pbix` incluyen los datos ya acondicionados del almacén.
+## Datos definitivos
+
+Las 8 tablas acondicionadas de la Etapa 3, que alimentan el almacén `otc_dw`, están en [`Datos_definitivos/OTC_datos_acondicionados.xlsx`](Datos_definitivos/OTC_datos_acondicionados.xlsx) y en CSV en [`Datos_definitivos/OTC_tablas_acondicionadas_csv.zip`](Datos_definitivos/OTC_tablas_acondicionadas_csv.zip). El script [`00_cargar_datos.sql`](00_cargar_datos.sql) crea y carga el almacén con esos mismos datos. Los Excel originales de OTC no se suben.
+
+Los documentos de la carpeta `Documentos_etapas/` son entregables de equipo (Ana Sofía López Martínez, Diego Pérez Sánchez, Daniela Martínez Sauceda, David Everardo Dix Cedeño y Alexis Arrazola Jiménez). Los cuadernos de presentación, los documentos `.md` y el reporte de la Evidencia 2 son individuales.
 
 ---
 
